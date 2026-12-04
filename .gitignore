@@ -1,0 +1,18 @@
+# Patient data - never commit
+*.xlsx
+*.xls
+*.csv
+generated_cifs/
+*.pdf
+
+# Build output
+build/
+dist/
+*.spec
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
